@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "taskflow": {
+      "command": "node",
+      "args": ["/home/vmuser/Desktop/untitled_unmastered/todo-app/todo-app/mcp-server.mjs"],
+      "env": {
+        "DATABASE_URL": "file:/home/vmuser/Desktop/untitled_unmastered/todo-app/todo-app/prisma/dev.db"
+      }
+    }
+  }
+}
